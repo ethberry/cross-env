@@ -14,7 +14,7 @@
   "devDependencies": {
     "@babel/eslint-parser": "8.1.2",
     "@babel/preset-env": "8.0.7",
-    "@ethberry/eslint-config": "5.0.13",
+    "@ethberry/eslint-config": "5.1.0",
     "husky": "9.1.7",
     "jest": "30.5.2",
     "lint-staged": "17.6.1",
