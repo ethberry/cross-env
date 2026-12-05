@@ -8,17 +8,17 @@
     "url": "https://github.com/ethberry/cross-env/issues"
   },
   "dependencies": {
-    "cross-spawn": "7.0.6"
+    "cross-spawn": "7.1.2"
   },
   "description": "Run scripts that set and use environment variables across platforms",
   "devDependencies": {
-    "@babel/eslint-parser": "8.1.2",
-    "@babel/preset-env": "8.0.7",
+    "@babel/eslint-parser": "8.1.5",
+    "@babel/preset-env": "8.1.5",
     "@ethberry/eslint-config": "5.0.13",
     "husky": "9.1.7",
     "jest": "30.5.2",
-    "lint-staged": "17.6.1",
-    "prettier": "3.10.1"
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.2"
   },
   "engines": {
     "node": ">=14",
